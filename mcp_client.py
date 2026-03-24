@@ -1,7 +1,7 @@
 from mcp.client.sse import sse_client
 from mcp import ClientSession
 
-MCP_URL = "http://127.0.0.1:8000/sse" # mcp client library i.e mcp.client.see imported above is giving this mcp server url. Basically our whole project mcp-ai-tutor is hosted on server and can be called using above url
+MCP_URL = "http://127.0.0.1:8000/sse" # mcp client library i.e mcp.client.sse imported above is giving this mcp server url. Basically our whole project mcp-ai-tutor is hosted on server and can be called using above url
 
 async def list_mcp_tools():
     async with sse_client(url = MCP_URL) as streams: # MCP server se live stream connection bana raha hai
